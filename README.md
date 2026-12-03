@@ -1,5 +1,16 @@
 # example-sidecar-buildpack
 
+## Usage
+
+Define property:
+`SIDECAR_COMMAND`
+
+e.g. `java -jar my-sidecar.jar`
+
+This command will be executed within a sidecar (`[APP/PROC/WEB/SIDECAR/SIDECAR_PROCESS/0]`)
+
+## existing
+
 To use this repo on a cloudfoundry instance simply zip it up and provide it to as a supply buildpack to a `cf push`
 Ex:
 
@@ -18,4 +29,3 @@ cd <app-rootdir>
 # note the buildpack created above cannot be the final buildpack
 cf push my-app -b <uploaded-buildpack-name> -b <final-buildpack>  
 ```
-
