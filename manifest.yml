@@ -7,5 +7,4 @@ include_files:
 - bin/detect
 - manifest.yml
 language: sidecar
-stack: cflinuxfs3
-
+stack: cflinuxfs4
